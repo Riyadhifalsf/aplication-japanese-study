@@ -164,22 +164,6 @@ Release builds are published through GitHub Releases.
 
 For a test build, use a pre-release tag such as `v1.7.1-beta.1` and attach the generated APK to the release.
 
-## Security
-
-Do not commit API keys, signing keys, Firebase configuration files containing secrets, or private environment files.
-
-```text
-.env
-*.jks
-*.keystore
-*.pem
-*.key
-service-account*.json
-android/key.properties
-**/google-services.json
-**/GoogleService-Info.plist
-```
-
 ## Repository
 
 GitHub: https://github.com/Riyadhifalsf/aplication-japanese-language-study
